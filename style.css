@@ -1,0 +1,585 @@
+/* *****************Mobile View****************** */
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+.header{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 5% 0%;
+  box-shadow: 0px -10px 30px 0px black;
+}
+.nav-links{
+  display: none;
+}
+.nav-links a{
+  text-decoration: none;
+  color: black;
+}
+.bars{
+  border: 1px solid;
+  padding: 1% 3%;
+  border-radius: 3px;
+}
+.bars:hover{
+  background-color: black;
+  color: white;
+  cursor: pointer;;
+}
+.nav-links .nav-items{
+  list-style: none;
+}
+.nav-items li{
+  margin: 0px 20px;
+}
+.nav-links .nav-items a{
+  text-decoration: none;
+}
+.hero-sec{
+  padding: 30% 5% 0% 5%;
+}
+.hero-heading{
+  text-align: center;
+  margin-bottom: 32px;
+}
+.hero-heading h2{
+  margin-bottom: 5px;
+}
+.hero-heading p{
+  font-size: 14px;
+  color: grey;
+}
+.hero-sec img{
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+}
+.hero-sec h4{
+  font-size: 24px;
+  font-weight:500;
+  margin-bottom: 1vh;
+}
+.hero-sec p{
+  margin-bottom: 1vh;
+  color: gray;
+}
+.hero-sec #read{
+  margin-bottom: 5vh;
+  color: gray;
+  overflow: hidden;
+  width: fit-content;
+}
+.hero-sec #read:hover{
+  cursor: pointer;
+}
+.hero-sec #read p:hover{
+transform: scale(0.8);
+}
+.bg1{
+  background: url("images/background.jpg") fixed;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 15vh;
+}
+.bg1overlay{
+  background-color: rgba(0,0,0,0.7);
+  width: 100%;
+  height: 45vh;
+  padding: 0% 5%;
+  align-content: center;
+}
+.bg1content{
+  text-align: center;
+}
+.bg1content h2{
+  color: red;
+  margin-bottom: 2vh;
+}
+.bg1content h3{
+ color: white; 
+ font-size: 16px;
+ margin-bottom: 3vh;
+}
+.bg1content button{
+  padding: 1vh 5vw;
+  font-size: 12px;
+  border-radius: 2px;
+  border: none;
+  font-weight: bold;
+  color: red;
+}
+.sermons-sec {
+  padding: 0% 5%;
+  margin-bottom: 15vh;
+}
+.sermons-sec .sermons-title{
+  padding: 0vh 55w;
+  text-align: center;
+  margin-bottom: 5vh;
+}
+.sermons-sec .sermons-title h2{
+  margin-bottom: 2vh;
+}
+.sermons-sec .sermons-title p{
+  font-size: 14px;
+  color: gray;
+}
+.sermons-cards img{
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 2%;
+  margin-top: 10%;
+
+}
+.sermons-cards .sermons-logo{
+  margin-bottom: 2vh;
+}
+.sermons-cards i{
+  color: gray;
+  margin: 0px 5px;
+  font-size: 15px;
+}
+.sermons1-date,.sermons2-date,.sermons3-date{
+  text-align: center;
+  width: fit-content;
+  padding: 1% 4%;
+  border-radius: 4px;
+  box-shadow: 0 0 10px 0;
+  margin: -8vh 0vw 2vh 3vw;
+  z-index: 1;
+  position: relative;
+  background-color: white;
+}
+.sermons-sec h3{
+  font-size: 26px;
+  font-weight: normal;
+  margin-bottom: 4%;
+}
+.sermons-card1:hover,.sermons-card2:hover,.sermons-card3:hover{
+  .sermons1-date,.sermons2-date,.sermons3-date{
+    background-color: red;
+    color: white;
+    transform: translateY(-5vh);
+    transition: 500ms;
+  }
+}
+.sermons-cards #sermon-date{
+  font-size: 26px;
+  font-weight: bold;
+}
+.sermons-cards #sermon-month{
+  font-weight: bold;
+}
+.sermons-cards .hr{
+  height: 0.5px ;
+  width: 90%;
+  background-color: rgb(230, 220, 220);
+  margin: auto;
+  margin-bottom: 4%;
+}
+.from,.category,.time{
+  margin-bottom:3% ;
+}
+.sermons-sec .sermons-card1,.sermons-sec .sermons-card2,.sermons-sec .sermons-card3{
+  margin-bottom: 25%; 
+}
+.sermons-cards .from i, .category i , .time i{
+  font-size: 13px;
+  color: red;
+}
+.sermons-cards .from p, .category p, .time p{
+  font-size: 13px;
+  color: gray;
+}
+.sermons-cards .from em, .category em, .time em{
+  font-size: 13px;
+  color: black;   
+}
+.bg2{
+  background: url("images/background2.jpg") fixed;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 15vh;
+}
+.bg2-overlay{
+  background-color: rgba(0,0,0,0.7);
+  width: 100%;
+  height: 30vh;
+  padding: 0% 5%;
+  align-content: center;
+}
+.bg2 .bg2-content{
+  color: white;
+}
+.bg2 .bg2-content h2{
+  margin-bottom: 10px;
+}
+.gallery{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15vh;
+
+}
+.gallery img{
+  width: 100%;
+  height: auto;
+}
+.gallery img:hover{
+  cursor:pointer;
+  filter: blur(5px);
+}
+.news-section{
+  padding: 0% 5%;
+  margin-bottom: 15vh;
+}
+.news-heading{
+  text-align: center;
+  margin-bottom: 32px;
+}
+.news-heading p{
+  color: grey;
+}
+.news-section img{
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 2%;
+}
+.news-section h4{
+  font-size: 24px;
+  font-weight:600;
+  margin-bottom: 2%;
+}
+.news-section p{
+  margin-bottom: 5%;
+  color: gray;
+}
+.news-cards .name-date{
+  display: flex;
+  flex-direction: row;
+}
+.name-date i{
+  color: red;
+  font-size: 14px;
+  margin: 0px 2px;
+}
+ .news-section .vr{
+  height: 3vh;
+    background-color: rgb(230, 220, 220);
+    width: 1px;
+    margin: 0px 10px;
+  }
+.name-date p{
+  font-size: 14px;
+}
+.news-section .news-card1,.news-section .news-card2,.news-section .news-card3{
+  margin-bottom: 25%;
+}
+.hero-sec .church,.hero-sec .history,.hero-sec .sermons{
+  margin-bottom: 25%;
+}
+.newsletter{
+  background-color: red;
+  padding: 6% 5%;
+}
+.newsletter h3{
+  font-size: 24px;
+  color: white ;
+  margin-bottom: 10px;
+}
+.newsletter h6{
+  font-size: 16px;
+  color: white;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+.newsletter form{
+  background-color: white;
+  display: flex;
+  border-radius: 5px;
+  padding: 0px 30px;
+  justify-content: space-between;
+}
+.newsletter input{
+  background-color: white;
+  border: none;
+  width: 40vw;
+}
+.newsletter button{
+    margin: 5px 0px;
+    padding: 5px 15px;
+    border: none;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+}
+.footer-section{
+  background-color: black;
+  padding: 10% 5% 5% 5%;
+}
+.footer-section img{
+  margin-bottom: 15px ;
+}
+.footer-section .footer-title p{
+  color: white;
+  font-size: 14px;
+  margin-bottom: 50px;
+}
+.footer-section h5{
+  font-size: 16px;
+  font-weight: normal;
+  color: white;
+  margin-bottom: 15px;
+}
+.footer-section .nav-items{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.footer-section li{
+  width: 35%;
+  margin: 0px 20px 10px 0px;
+}
+.footer-section li a{
+  font-size: 14px;
+  text-decoration: none;
+  color: gray;
+  margin-left: 0px ;
+}
+.footer-section .quick-link{
+  margin-bottom: 50px;
+}
+.footer-section .news-latest i{
+  color: red;
+  padding: 0px 5px;
+}
+.footer-section .news-latest a{
+  text-decoration: none;
+  color: gray;
+  margin-bottom: 3%;
+}
+.footer-section .news-latest{
+  margin-bottom: 50px;
+}
+.footer-section .news-latest p{
+  margin-bottom: 10%;
+  color: white;
+
+}
+.footer-section .contact-us p{
+  margin-bottom: 25px;
+}
+.footer-section .contact-us a{
+  text-decoration: none;
+  color: gray;
+}
+.footer-section .contact-us i{
+  color: red;
+}
+
+.footer-section .copy,a{
+  text-align: center;
+  text-decoration: none;
+  color: white;
+}
+
+
+@media only screen and (min-width: 768px){
+/* *****************Tablet View****************** */
+.header{
+  padding: 3% 0%;
+}
+.bars{
+  padding: 1% 2.5%;
+}
+.hero-sec{
+  padding: 10% 5%;
+}
+.hero-heading h2{
+  font-size: 30px;
+}
+.hero-heading p{
+  font-size: 16px;
+}
+.hero-sec .cards{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.hero-sec .church,.hero-sec .history,.hero-sec .sermons{
+  width: 48%;
+  margin-bottom: 5%;
+}
+.hero-sec .sermons{
+  margin: auto;
+}
+.bg1content h3{
+ padding: 0vw 10vw ;
+}
+.sermons-sec .sermons-title p{
+  font-size: 14px;
+  padding: 0vh 5vw;
+}
+.sermons-sec .sermons-cards{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.sermons-sec .sermons-card1,.sermons-sec .sermons-card2,.sermons-sec .sermons-card3{
+  width: 48%;
+  margin-bottom: 5%;
+}
+.sermons-sec .sermons-card3{
+  margin: auto;
+}
+.sermons1-date,.sermons2-date,.sermons3-date{
+  padding: 1% 4%;
+  margin: -8vh 0vw 2vh 2vw;
+}
+.bg2 .bg2-content h2{
+  font-size: 30px;
+}
+.bg2 .bg2-content{
+  margin: 0%;
+}
+.gallery{
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.gallery img{
+  width: 50%;
+}
+.news-section .news-cards{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.news-section .news-card1,.news-section .news-card2,.news-section .news-card3{
+ margin-bottom: 5%;
+ width: 48%;
+}
+.news-section .news-card3{
+  margin: auto;
+}
+.footer-section .footer-links{
+  display: flex;
+  flex-wrap: wrap;
+}
+.footer-section .quick-link, .footer-section .news-latest,.footer-section .contact-us{
+  width: 50%;
+}
+}
+
+@media only screen and (min-width: 992px){
+/* *****************Desktop View****************** */
+.header{
+  padding: 2% 0%;
+  justify-content: space-between;
+}
+.nav-links{
+  display: block;
+  margin-right: 10%;
+}
+.nav-items{
+  display: flex;
+}
+.bars{
+  display: none;
+}
+.hero-sec{
+  padding: 7% 4%;
+}
+.hero-heading{
+  margin: 0vh 10vh 5vh 10vh;
+}
+.header .navlogo{
+  padding: 0px 60px;
+}
+.hero-sec .cards{
+  padding:  0% 10%
+}
+.hero-sec .church,.hero-sec .history,.hero-sec .sermons{
+  width:30%;
+}
+.hero-sec .sermons{
+  margin: 0%;
+}
+.bg1content h3{
+  font-size: 30px;
+  padding: 0vw 10vw ;
+}
+.bg1overlay{
+  height: 50vh;
+}
+.bg1content button{
+  padding: 10px 20px;
+}
+.bg1content h3{
+  margin-bottom: 5vh;
+}
+.sermons-sec .sermons-title p{
+  font-size: 16px;
+  padding: 0vh 20vw;
+}
+.sermons-sec .sermons-cards{
+  padding:  0% 10%
+}
+.sermons-sec .sermons-card1,.sermons-sec .sermons-card2,.sermons-sec .sermons-card3{
+  width: 30%;
+}
+.sermons-sec .sermons-card3{
+  margin: 0%;
+}
+.sermons1-date,.sermons2-date,.sermons3-date{
+  padding: 1% 4%;
+  margin: -8vh 0vw 2vh 1vw;
+}
+.gallery img{
+  width: 20%;
+}
+.bg2 .bg2-content{
+  margin-left: 10%;
+}
+.footer-links{
+  justify-content: space-between;
+}
+.news-section .news-card1,.news-section .news-card2,.news-section .news-card3{
+  width: 30%;
+}
+.news-section .news-cards{
+  padding:  0% 10%
+
+}
+.news-section .news-card3{
+  margin: 0%;
+}
+.newsletter{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.newsletter form{
+  height: fit-content;
+  padding: 0px 5px;
+  width: 40vw;
+  height: 8vh;
+}
+.newsletter{
+  background-color: red;
+  padding:4% 10%
+;}
+.newsletter button{
+  padding: 0px 40px;
+}
+.footer-section .quick-link, .footer-section .news-latest,.footer-section .contact-us{
+  width: 30%;
+}
+}
